@@ -1,0 +1,15 @@
+# Local datasets and generated artifacts
+/data/
+/outputs/
+/reports/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
